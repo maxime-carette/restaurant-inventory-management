@@ -1,5 +1,6 @@
 {
-  "name": "L'Inventaire Resto-Hôtel",
-  "description": "Une application professionnelle pour la gestion d'inventaire d'hôtel-restaurant, permettant l'import/export de données Excel, la mise à jour des prix et l'analyse intelligente des stocks.",
-  "requestFramePermissions": []
+  "name": "Copy of L\u0027Inventaire Resto-Hôtel",
+  "description": "Une application professionnelle pour la gestion d\u0027inventaire d\u0027hôtel-restaurant, permettant l\u0027import/export de données Excel, la mise à jour des prix et l\u0027analyse intelligente des stocks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
 }
